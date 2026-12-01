@@ -35,7 +35,7 @@
 <body>
 
 <h1>Aurdio Privacy Policy</h1>
-<p class="updated">Last updated: November 2026</p>
+<p class="updated">Last updated: December 2026</p>
 
 <p class="summary">Your music, your listening activity and Aurdio's AI features stay on your device.</p>
 
@@ -56,12 +56,16 @@
   <li><strong>Playback state and preferences</strong> &mdash; your queue, play history, favorites, playlists, EQ and sound settings, output settings and appearance choices.</li>
   <li><strong>EQ and equipment profiles</strong> &mdash; including, if you use the AI sound assistant, the request you typed (for example, "make the bass hit harder") and which on-device model produced the result, so you can see how a sound profile was created.</li>
   <li><strong>The optional on-device AI model</strong>, if you choose to download it (see section 3).</li>
+  <li><strong>Aurdio Pro status</strong> &mdash; whether Aurdio Pro is unlocked on this device, so Pro keeps working offline (see section 7).</li>
+  <li><strong>Rating-prompt counters</strong> &mdash; how many songs you have played, when you first used Aurdio and when it last offered the Google Play rating dialog, so it is never shown too early or too often (see section 7).</li>
+  <li><strong>Language choice</strong> &mdash; if you pick a language for Aurdio, Android stores that choice for the app.</li>
 </ul>
-<p>Information about connected audio devices (such as a USB DAC's supported formats) is read locally to configure playback and is not sent anywhere.</p>
+<p>Information about connected audio devices &mdash; such as the name and type of the Bluetooth speaker, headphones or USB DAC you are playing on, or a USB DAC's supported formats &mdash; is read locally from Android to show it in the app and configure playback, and is not sent anywhere.</p>
 
 <h2>3. Network Use</h2>
-<p>Every core feature of Aurdio works fully offline. The app makes one kind of network connection, and only when you ask it to: if you choose to download the optional AI model, Aurdio Sound AI, from Settings &rarr; Downloads / Local Model, Aurdio downloads the model file from our model page on Hugging Face (<a href="https://huggingface.co/appcrafttechnologies/aurdio-intent-qwen2.5-0.5b-gguf" rel="noopener">huggingface.co/appcrafttechnologies</a>). The model is our fine-tune of Qwen2.5-0.5B-Instruct, published under the Apache License 2.0.</p>
+<p>Every core feature of Aurdio works fully offline. Aurdio itself makes one kind of network connection, and only when you ask it to: if you choose to download the optional AI model, Aurdio Sound AI, from Settings &rarr; Downloads / Local Model, Aurdio downloads the model file from our model page on Hugging Face (<a href="https://huggingface.co/appcrafttechnologies/aurdio-intent-qwen2.5-0.5b-gguf" rel="noopener">huggingface.co/appcrafttechnologies</a>). The model is our fine-tune of Qwen2.5-0.5B-Instruct, published under the Apache License 2.0.</p>
 <p>This is a plain file download. It does not include your name, your music library, your AI requests or any other personal information. As with any internet connection, Hugging Face can see your device's IP address while serving the file; its handling of that information is governed by <a href="https://huggingface.co/privacy" rel="noopener">Hugging Face's privacy policy</a>. Before the model can be used, Aurdio checks the downloaded file against its published checksum.</p>
+<p>Aurdio Pro purchases and the rating dialog go through the Google Play Store app on your device, which connects to Google as described in section 7. Aurdio does not send anything to us.</p>
 
 <h2>4. Analytics, Crash Reporting and Advertising</h2>
 <p>Aurdio does not contain any analytics, crash-reporting, tracking or advertising SDKs. No usage data is collected or sent to us or to third parties, and Aurdio shows no ads.</p>
@@ -73,10 +77,14 @@
 <ul>
   <li><strong>Notifications and foreground service (media playback)</strong> &mdash; to show playback controls and keep music playing while the app is in the background.</li>
   <li><strong>Internet</strong> &mdash; used only for the optional AI model download described in section 3.</li>
+  <li><strong>Google Play billing</strong> &mdash; lets Aurdio offer the optional Aurdio Pro purchase through Google Play (section 7).</li>
 </ul>
 
 <h2>7. Purchases</h2>
-<p>Aurdio is a paid app sold through Google Play. Your purchase and payment are processed entirely by Google Play under Google's own terms and privacy policy; we never receive or store your payment details. Aurdio has no in-app purchases or subscriptions. If that changes, this policy will be updated first to describe exactly what is processed and by whom. See also our <a href="aurdio_terms_of_service.html">Terms of Service</a>.</p>
+<p>Aurdio is free. <strong>Aurdio Pro</strong> is an optional one-time in-app purchase (no subscription) that unlocks Ask Aurdio, Bit-perfect mode and custom EQ profiles. Purchases are made through <strong>Google Play Billing</strong>: payment is processed entirely by Google Play under <a href="https://play.google.com/about/play-terms/" rel="noopener">Google's terms</a> and <a href="https://policies.google.com/privacy" rel="noopener">privacy policy</a>, and we never receive or store your payment details.</p>
+<p>To know whether Pro is unlocked, Aurdio asks Google Play on your device for the status of the Aurdio Pro purchase (the product, its purchase state and a purchase token Google issues), confirms the purchase to Google Play as its rules require, and stores only "Pro unlocked" on your device. Aurdio does not receive your name, email address or payment information, and has no server of ours that records purchases. People who already used Aurdio when it was a paid app keep Pro without buying it again; this is decided on the device from the app's own install information.</p>
+<p><strong>Rating dialog.</strong> After you have used Aurdio for a while, it may ask Google Play to show its in-app rating dialog. Whether it appears is decided by Google Play, and any rating or review you leave is handled by Google under its own terms; Aurdio does not see what you submit.</p>
+<p>See also our <a href="aurdio_terms_of_service.html">Terms of Service</a>.</p>
 
 <h2>8. Data Retention and Deletion</h2>
 <p>Because your data is stored only on your device, you are in full control of it:</p>
