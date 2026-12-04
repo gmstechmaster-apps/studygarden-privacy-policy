@@ -35,16 +35,16 @@
 <body>
 
 <h1>MurmurAI Privacy Policy</h1>
-<p class="updated">Last updated: 3 December 2026 · Android app “MurmurAI – Private Offline AI”, package com.gmstechmaster.murmurai</p>
+<p class="updated">Last updated: 4 December 2026 · Android app “MurmurAI – Private Offline AI”, package com.gmstechmaster.murmurai</p>
 
-<p class="summary">MurmurAI runs its AI entirely on your phone. Your chats, documents and images never reach us — there are no MurmurAI servers, no account, no ads and no tracking.</p>
+<p class="summary">MurmurAI runs its AI entirely on your phone. Your chats, documents and images stay on your phone. There is no account, no ads and no tracking. The only content we ever receive is a report you choose to send about an AI reply or image (section 6).</p>
 
 <h2>1. Controller</h2>
 <p>APPCRAFT TECHNOLOGIES, 2nd Floor, Rekha Garden, Block 1, Guduvanchery, VV Iyer Street, Chengalpattu, Tamil Nadu 603202, India · <a href="mailto:info@appcrafttechnologies.com">info@appcrafttechnologies.com</a> · Support: <a href="mailto:appscrafttechnologies@gmail.com">appscrafttechnologies@gmail.com</a></p>
 
 <h2>2. What we do not collect</h2>
 <ul>
-<li>No chat messages, AI replies, prompts, documents or images</li>
+<li>No chat messages, AI replies, prompts, documents or images, except the text of a report you choose to send (section 6)</li>
 <li>No account, name, email address or phone number — there is no sign-up</li>
 <li>No analytics, telemetry, crash reports or performance data</li>
 <li>No advertising IDs, device identifiers or location</li>
@@ -56,10 +56,10 @@
 <p>Conversations, your “additional context”, custom assistants, imported documents, generated images, usage statistics and settings are stored in the app's private storage, which other apps cannot read. Android cloud backup and device transfer are disabled for MurmurAI, so this data is not copied to Google Drive. A parental PIN, if you set one, is stored only as a salted one-way hash. You can delete any message or chat at any time, or erase everything with “Privacy &amp; Legal › Wipe all on-device data”. Uninstalling the app also removes all of its data.</p>
 
 <h2>4. On-device AI and safety checks</h2>
-<p>All AI processing — chat, document questions, voice replies, image creation and the safety checks that review messages, replies and images — runs on your phone. No content is sent anywhere for processing or moderation.</p>
+<p>All AI processing — chat, document questions, voice replies, image creation and the safety checks that review messages, replies and images — runs on your phone. No content is sent anywhere for AI processing or automatic moderation.</p>
 
 <h2>5. When the app uses the internet</h2>
-<p>MurmurAI works offline. Apart from the Google Play check in section 7, it connects to the internet only for the following, and these providers act independently under their own privacy policies:</p>
+<p>MurmurAI works offline. Apart from the Google Play check in section 8 and reports you choose to send (section 6), it connects to the internet only for the following, and these providers act independently under their own privacy policies:</p>
 <ul>
 <li><strong>Downloading AI models.</strong> When you download a model (and the required safety models), the file is fetched directly from Hugging Face; a required safety model that is missing is downloaded again automatically (<a href="https://huggingface.co/privacy">huggingface.co/privacy</a>). As with any download, Hugging Face receives your IP address and the file requested. Model search inside the app only searches MurmurAI's built-in list on your phone.</li>
 <li><strong>Research Mode (web search).</strong> Off by default; you switch it on per chat, and it is used only when a message needs current or factual information. Only the search words are sent — never your conversation — to DuckDuckGo, or to Bing's public search feed if DuckDuckGo is unavailable. News questions may also query Google News, and “who/what is” questions Wikipedia. The top result pages are then opened directly from those websites, which receive your IP address like any website visit.</li>
@@ -67,34 +67,43 @@
 <li><strong>Voice input.</strong> When you tap the microphone, MurmurAI requests on-device speech recognition. If your phone has no on-device recogniser, Android's system speech service is used, which may be provided by Google under its own privacy policy. Spoken replies are produced on your phone.</li>
 </ul>
 
-<h2>6. Permissions</h2>
+<h2>6. Reports about AI content</h2>
+<p>You can report an AI reply or image inside the app. Nothing is sent until you tap <strong>Send report</strong>, and the app first shows you exactly what will be sent:</p>
 <ul>
-<li><strong>Internet / network state</strong> — only for the features in section 5. <strong>Google Play billing</strong> — only for MurmurAI Pro (section 7).</li>
+<li>the reason you chose, the AI model's name and the app version;</li>
+<li>the reported reply, or for an image only its prompt (never the picture);</li>
+<li>your question, only if you tick “Include my question”.</li>
+</ul>
+<p>The time of the report is added. No account, name, email address, device identifier or location is included. Please do not report content that shows personal details. Reports are stored for us by Google (Firebase Cloud Firestore) in Mumbai, India (<a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>); Google receives your IP address when you send one. We use reports only to review harmful or wrong AI content and to improve MurmurAI's safety filters, never for advertising or to train AI models, and we delete them within 90 days. If you are in the EEA, the UK or Switzerland, sending a report means it is processed in India. Legal basis: our legitimate interest in keeping the app safe and meeting app-store rules for AI content (Art. 6(1)(f) GDPR). Reports are not linked to you; to ask about one, tell us roughly when you sent it and what it contained.</p>
+
+<h2>7. Permissions</h2>
+<ul>
+<li><strong>Internet / network state</strong> — only for the features in sections 5 and 6. <strong>Google Play billing</strong> — only for MurmurAI Pro (section 8).</li>
 <li><strong>Microphone</strong> — only while you use voice input or voice mode.</li>
 <li><strong>Notifications, foreground service, wake lock</strong> — to show download and image-creation progress and let long tasks finish while the app is in the background.</li>
 </ul>
 
-<h2>7. MurmurAI Pro (optional purchase)</h2>
+<h2>8. MurmurAI Pro (optional purchase)</h2>
 <p>MurmurAI is free. MurmurAI Pro is an optional one-time purchase through Google Play. To show the price and check whether you own Pro, the app asks the Google Play Store app on your phone, which may contact Google under your Google account; only the Pro status is saved on your device, and the billing component's log upload is disabled in MurmurAI. Google processes the payment and download data under its own responsibility (<a href="https://policies.google.com/privacy">policies.google.com/privacy</a>). We do not receive your payment details or other personal data about you.</p>
 
-<h2>8. Children</h2>
-<p>MurmurAI is not directed at children under 13 and collects no personal data from anyone, including children. Parents can lock image creation with a PIN in “Privacy &amp; Legal”.</p>
+<h2>9. Children</h2>
+<p>MurmurAI is for people aged 13 and over. It is not directed at children under 13 and does not knowingly collect personal data from children. Users under 18 should ask a parent or guardian before sending a report. Parents can lock image creation with a PIN in “Privacy &amp; Legal”.</p>
 
-<h2>9. Security</h2>
-<p>Your data is protected by Android's app sandbox and your device lock. Network connections use HTTPS. Because your content never leaves your phone through MurmurAI, keeping your phone secure is the most important protection.</p>
+<h2>10. Security</h2>
+<p>Your data is protected by Android's app sandbox and your device lock. Network connections use HTTPS. Because your content is kept on your phone, keeping your phone secure is the most important protection.</p>
 
-<h2>10. Your rights</h2>
-<p>Where we process personal data, you have the rights of access, rectification, erasure, restriction, data portability and objection (Art. 15–21 GDPR) and the right to lodge a complaint with a data protection supervisory authority. Because MurmurAI does not transmit data to us, we generally hold no data about you.</p>
+<h2>11. Your rights</h2>
+<p>Where we process personal data, you have the rights of access, rectification, erasure, restriction, data portability and objection (Art. 15–21 GDPR) and the right to lodge a complaint with a data protection supervisory authority. Apart from reports you choose to send, MurmurAI does not transmit data to us, so we generally hold no data about you.</p>
 
-<h2>11. Changes</h2>
+<h2>12. Changes</h2>
 <p>This policy may be updated, for example when new features are added. The current version is always published at this address and shown in the app.</p>
 
 <hr>
 <div lang="de">
 <h1>Datenschutzerklärung – MurmurAI</h1>
-<p class="updated">Stand: 3. Dezember 2026 · Android-App „MurmurAI – Private Offline AI“</p>
+<p class="updated">Stand: 4. Dezember 2026 · Android-App „MurmurAI – Private Offline AI“</p>
 
-<p class="summary">MurmurAI führt die KI vollständig auf Ihrem Telefon aus. Ihre Chats, Dokumente und Bilder erreichen uns nie – keine MurmurAI-Server, kein Konto, keine Werbung, kein Tracking.</p>
+<p class="summary">MurmurAI führt die KI vollständig auf Ihrem Telefon aus. Ihre Chats, Dokumente und Bilder bleiben auf Ihrem Telefon. Kein Konto, keine Werbung, kein Tracking. Wir erhalten nur Meldungen zu KI-Antworten oder -Bildern, die Sie selbst absenden (Abschnitt 6).</p>
 
 <h2>1. Verantwortlicher</h2>
 <address>
@@ -114,10 +123,10 @@ Support: <a href="mailto:appscrafttechnologies@gmail.com">appscrafttechnologies@
 <p>Unterhaltungen, Ihr „zusätzlicher Kontext“, eigene Assistenten, importierte Dokumente, erzeugte Bilder, Nutzungsstatistiken und Einstellungen werden im privaten App-Speicher abgelegt, den andere Apps nicht lesen können. Android-Cloud-Backup und Geräteübertragung sind für MurmurAI deaktiviert. Eine Eltern-PIN wird nur als gesalzener Einweg-Hash gespeichert. Sie können jederzeit einzelne Nachrichten oder Chats löschen oder unter „Datenschutz &amp; Rechtliches › Alle Gerätedaten löschen“ alles entfernen; auch die Deinstallation löscht alle Daten.</p>
 
 <h2>4. KI und Sicherheitsprüfungen auf dem Gerät</h2>
-<p>Die gesamte KI-Verarbeitung – Chat, Fragen zu Dokumenten, Sprachantworten, Bilderstellung sowie die Sicherheitsprüfungen von Nachrichten, Antworten und Bildern – läuft auf Ihrem Telefon. Es werden keine Inhalte zur Verarbeitung oder Moderation übermittelt.</p>
+<p>Die gesamte KI-Verarbeitung – Chat, Fragen zu Dokumenten, Sprachantworten, Bilderstellung sowie die Sicherheitsprüfungen von Nachrichten, Antworten und Bildern – läuft auf Ihrem Telefon. Es werden keine Inhalte zur KI-Verarbeitung oder automatischen Moderation übermittelt.</p>
 
 <h2>5. Wann die App das Internet nutzt</h2>
-<p>MurmurAI funktioniert offline. Abgesehen von der Google-Play-Abfrage in Abschnitt 7 wird eine Internetverbindung nur für Folgendes genutzt; die Anbieter handeln jeweils in eigener Verantwortung:</p>
+<p>MurmurAI funktioniert offline. Abgesehen von der Google-Play-Abfrage in Abschnitt 8 und Meldungen, die Sie absenden (Abschnitt 6), wird eine Internetverbindung nur für Folgendes genutzt; die Anbieter handeln jeweils in eigener Verantwortung:</p>
 <ul>
 <li><strong>Herunterladen von KI-Modellen</strong> direkt von Hugging Face (<a href="https://huggingface.co/privacy">huggingface.co/privacy</a>); ein fehlendes, vorgeschriebenes Sicherheitsmodell wird automatisch erneut geladen; Hugging Face erhält dabei Ihre IP-Adresse und die angeforderte Datei. Die Modellsuche in der App durchsucht nur die integrierte Liste auf Ihrem Gerät.</li>
 <li><strong>Recherche-Modus (Websuche)</strong>, standardmäßig aus und pro Chat aktivierbar: Nur die Suchbegriffe – nie Ihre Unterhaltung – werden an DuckDuckGo bzw. ersatzweise an den öffentlichen Such-Feed von Bing gesendet; bei Nachrichtenfragen ggf. auch an Google News, bei „Wer/Was ist“-Fragen an Wikipedia. Die besten Ergebnisseiten werden direkt von den jeweiligen Websites geladen, die dabei wie bei jedem Website-Besuch Ihre IP-Adresse erhalten.</li>
@@ -125,22 +134,25 @@ Support: <a href="mailto:appscrafttechnologies@gmail.com">appscrafttechnologies@
 <li><strong>Spracheingabe:</strong> Beim Tippen auf das Mikrofon wird eine Spracherkennung auf dem Gerät angefordert; ist keine vorhanden, nutzt Android seinen System-Sprachdienst (ggf. von Google, mit eigener Datenschutzerklärung). Gesprochene Antworten werden auf dem Gerät erzeugt.</li>
 </ul>
 
-<h2>6. Berechtigungen</h2>
-<p>Internet/Netzwerkstatus nur für die Funktionen in Abschnitt 5; Google-Play-Abrechnung nur für MurmurAI Pro (Abschnitt 7); Mikrofon nur während der Spracheingabe bzw. des Sprachmodus; Benachrichtigungen, Vordergrunddienst und Wake-Lock für den Fortschritt von Downloads und Bilderstellung im Hintergrund.</p>
+<h2>6. Meldungen zu KI-Inhalten</h2>
+<p>Sie können eine KI-Antwort oder ein KI-Bild in der App melden. Gesendet wird erst, wenn Sie auf „Send report“ tippen; vorher zeigt die App genau an, was gesendet wird: der gewählte Grund, der Name des KI-Modells, die App-Version, die gemeldete Antwort bzw. bei einem Bild nur dessen Beschreibung (nie das Bild) und Ihre Frage nur, wenn Sie sie mitsenden wählen. Die Uhrzeit wird ergänzt. Kein Konto, Name, E-Mail, Gerätekennung oder Standort. Bitte melden Sie keine Inhalte mit persönlichen Angaben. Die Meldungen werden für uns von Google (Firebase Cloud Firestore) in Mumbai, Indien, gespeichert; Google erhält dabei Ihre IP-Adresse. Wir nutzen Meldungen nur, um schädliche oder falsche KI-Inhalte zu prüfen und die Sicherheitsfilter zu verbessern, nie für Werbung oder KI-Training, und löschen sie spätestens nach 90 Tagen. Aus dem EWR, dem Vereinigten Königreich oder der Schweiz bedeutet das Senden eine Verarbeitung in Indien. Rechtsgrundlage: berechtigtes Interesse an einer sicheren App und an der Einhaltung der Regeln der App-Stores für KI-Inhalte (Art. 6 Abs. 1 lit. f DSGVO).</p>
 
-<h2>7. MurmurAI Pro (optionaler Kauf)</h2>
+<h2>7. Berechtigungen</h2>
+<p>Internet/Netzwerkstatus nur für die Funktionen in den Abschnitten 5 und 6; Google-Play-Abrechnung nur für MurmurAI Pro (Abschnitt 8); Mikrofon nur während der Spracheingabe bzw. des Sprachmodus; Benachrichtigungen, Vordergrunddienst und Wake-Lock für den Fortschritt von Downloads und Bilderstellung im Hintergrund.</p>
+
+<h2>8. MurmurAI Pro (optionaler Kauf)</h2>
 <p>MurmurAI ist kostenlos. MurmurAI Pro ist ein optionaler Einmalkauf über Google Play. Um den Preis anzuzeigen und zu prüfen, ob Sie Pro besitzen, fragt die App die Google-Play-Store-App auf Ihrem Telefon ab, die dafür über Ihr Google-Konto Google kontaktieren kann; auf Ihrem Gerät wird nur der Pro-Status gespeichert, und das Hochladen von Protokollen durch die Abrechnungskomponente ist in MurmurAI deaktiviert. Google verarbeitet Zahlungs- und Downloaddaten in eigener Verantwortung (<a href="https://policies.google.com/privacy">policies.google.com/privacy</a>). Wir erhalten keine Zahlungsdaten oder sonstigen personenbezogenen Daten über Sie.</p>
 
-<h2>8. Kinder</h2>
-<p>MurmurAI richtet sich nicht an Kinder unter 13 Jahren und erhebt von niemandem personenbezogene Daten. Eltern können die Bilderstellung unter „Datenschutz &amp; Rechtliches“ mit einer PIN sperren.</p>
+<h2>9. Kinder</h2>
+<p>MurmurAI ist für Personen ab 13 Jahren. Die App richtet sich nicht an Kinder unter 13 Jahren und erhebt wissentlich keine personenbezogenen Daten von Kindern. Unter 18-Jährige sollten vor dem Senden einer Meldung einen Elternteil fragen. Eltern können die Bilderstellung unter „Datenschutz &amp; Rechtliches“ mit einer PIN sperren.</p>
 
-<h2>9. Sicherheit</h2>
+<h2>10. Sicherheit</h2>
 <p>Ihre Daten sind durch die App-Sandbox von Android und Ihre Gerätesperre geschützt. Netzwerkverbindungen nutzen HTTPS.</p>
 
-<h2>10. Ihre Rechte</h2>
+<h2>11. Ihre Rechte</h2>
 <p>Soweit wir personenbezogene Daten verarbeiten, haben Sie das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch (Art. 15–21 DSGVO) sowie das Recht auf Beschwerde bei einer Datenschutz-Aufsichtsbehörde. Da MurmurAI keine Daten an uns übermittelt, liegen uns in der Regel keine Daten über Sie vor.</p>
 
-<h2>11. Änderungen</h2>
+<h2>12. Änderungen</h2>
 <p>Diese Datenschutzerklärung kann angepasst werden, z. B. wenn neue Funktionen hinzukommen. Die aktuelle Fassung ist stets unter dieser Adresse veröffentlicht und in der App einsehbar.</p>
 </div>
 </body>
